@@ -39,7 +39,7 @@
 	"dependencies": {
 		"@directus/drive": "9.10.0",
 		"@google-cloud/storage": "^5.8.5",
-		"lodash": "4.17.21",
+		"lodash": "4.18.1",
 		"normalize-path": "^3.0.0"
 	},
 	"devDependencies": {
